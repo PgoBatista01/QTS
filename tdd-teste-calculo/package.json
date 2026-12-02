@@ -1,0 +1,17 @@
+{
+  "name": "tdd-teste-calculo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "Paula",
+  "license": "ISC",
+  "dependencies": {
+    "save-dev": "^0.0.1-security"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}

@@ -1,0 +1,36 @@
+<%- include('partials/header.ejs') %>
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vídeos</title>
+</head>
+<body>
+
+    <h1>Meus Vídeos</h1>
+    <hr>
+    <h4>Assistindo aos meus vídeos</h4>
+
+    <p>Essa página está sendo renderizada como EJS</p>
+
+    <table border="1">
+        <tr>
+            <th width="120px">Título do Vídeo:</th>
+            <th>Tempo:</th>
+        </tr>
+
+        <% video.forEach(function(video){ %>
+        <tr>
+            <td><%= video.titulo %></td>
+            <td><%= video.tempo %></td>
+        </tr>
+        <% }) %>
+
+    </table>
+
+</body>
+</html>
+
+<%- include('partials/footer.ejs') %>

@@ -1,0 +1,33 @@
+<%- include ('partials/header.ejs') %>
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedidos</title>
+</head>
+<body>
+
+    
+    <h1>Meus Pedidos</h1>
+    <hr>
+    <h4>Iniciando os estudo com node.js</h4>
+
+    <p>Essa página está sendo renderizada como EJS</p>
+
+    <table border="1">
+        <tr>
+            <th width="120px">Nome:</th>
+            <th>Preço:</th>
+        </tr>
+        <tr>
+        <% produtos.forEach(function(produto){ %>
+            <td><%= produto.nome %></td>
+            <td><%= produto.preco %></td>
+        </tr>
+        <% }) %>
+    </table>
+</body>
+</html>
+<%- include ('partials/footer.ejs') %>

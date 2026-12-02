@@ -1,0 +1,18 @@
+{
+  "name": "etec-paula",
+  "version": "1.0.0",
+  "description": "Atividade Express e Teste de Integração",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "supertest": "^7.3.1"
+  }
+}
